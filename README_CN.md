@@ -53,7 +53,7 @@
 
 1. **克隆仓库**
    ```bash
-   git clone https://github.com/yourusername/multi-elevator-system.git
+   git clone https://github.com/kinghuihui9999/multi-elevator-system.git
    cd multi-elevator-system
    ```
 
@@ -285,9 +285,9 @@ LOAD_PENALTY = 2          # 负载因子乘数
 
 ## 📞 联系方式
 
-- **项目链接**: [https://github.com/yourusername/multi-elevator-system](https://github.com/yourusername/multi-elevator-system)
-- **问题反馈**: [报告错误和请求功能](https://github.com/yourusername/multi-elevator-system/issues)
-- **讨论交流**: [加入讨论](https://github.com/yourusername/multi-elevator-system/discussions)
+- **项目链接**: [https://github.com/kinghuihui9999/multi-elevator-system](https://github.com/kinghuihui9999/multi-elevator-system)
+- **问题反馈**: [报告错误和请求功能](https://github.com/kinghuihui9999/multi-elevator-system/issues)
+- **讨论交流**: [加入讨论](https://github.com/kinghuihui9999/multi-elevator-system/discussions)
 
 ---
 
@@ -295,6 +295,6 @@ LOAD_PENALTY = 2          # 负载因子乘数
 
 **⭐ 如果这个仓库对您有帮助，请给它一个星标！⭐**
 
-用 ❤️ 制作 by [您的姓名](https://github.com/yourusername)
+用 ❤️ 制作 by [kinghuihui9999](https://github.com/kinghuihui9999)
 
 </div>

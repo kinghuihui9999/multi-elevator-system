@@ -53,7 +53,7 @@ ElevatorManager (Central Control)
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/multi-elevator-system.git
+   git clone https://github.com/kinghuihui9999/multi-elevator-system.git
    cd multi-elevator-system
    ```
 
@@ -285,9 +285,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Contact
 
-- **Project Link**: [https://github.com/yourusername/multi-elevator-system](https://github.com/yourusername/multi-elevator-system)
-- **Issues**: [Report bugs and request features](https://github.com/yourusername/multi-elevator-system/issues)
-- **Discussions**: [Join the discussion](https://github.com/yourusername/multi-elevator-system/discussions)
+- **Project Link**: [https://github.com/kinghuihui9999/multi-elevator-system](https://github.com/kinghuihui9999/multi-elevator-system)
+- **Issues**: [Report bugs and request features](https://github.com/kinghuihui9999/multi-elevator-system/issues)
+- **Discussions**: [Join the discussion](https://github.com/kinghuihui9999/multi-elevator-system/discussions)
 
 ---
 
@@ -295,6 +295,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **⭐ Star this repository if you found it helpful! ⭐**
 
-Made with ❤️ by [Your Name](https://github.com/yourusername)
+Made with ❤️ by [kinghuihui9999](https://github.com/kinghuihui9999)
 
 </div>
