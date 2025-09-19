@@ -1,0 +1,21 @@
+# Multi-Elevator Cooperative Control System
+# Python Dependencies
+
+# Core GUI Framework (usually included with Python)
+# tkinter  # Included with Python standard library
+
+# No additional external dependencies required!
+# This project uses only Python standard library modules:
+# - tkinter (GUI framework)
+# - threading (multi-threading support)
+# - time (timing operations)
+# - enum (enumeration support)  
+# - collections (data structures)
+# - queue (thread-safe queues)
+# - math (mathematical operations)
+# - unittest (testing framework)
+
+# For development and testing only:
+# pytest>=6.0.0  # Optional: for advanced testing
+# flake8>=3.8.0   # Optional: for code style checking
+# black>=21.0.0   # Optional: for code formatting
